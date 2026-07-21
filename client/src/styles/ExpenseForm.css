@@ -1,0 +1,155 @@
+.expense-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  transition: 0.3s;
+}
+
+.app.dark .expense-form {
+  background: #1e1e1e;
+  color: #f1f1f1;
+  box-shadow: 0 2px 8px rgba(255,255,255,0.05);
+}
+
+.expense-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.expense-form input,
+.expense-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.app.dark .expense-form input,
+.app.dark .expense-form select {
+  background: #2a2a2a;
+  color: white;
+  border: 1px solid #444;
+}
+
+/* Focus uses theme color */
+.expense-form input:focus,
+.expense-form select:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 6px rgba(79, 70, 229, 0.25);
+}
+
+/* File input */
+.expense-form input[type="file"] {
+  border: none;
+  padding: 6px 0;
+  background: transparent;
+}
+
+/* Submit Button */
+.expense-form button {
+  width: 100%;
+  padding: 12px;
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.expense-form button:hover {
+  opacity: 0.9;
+}
+
+/* Receipt Preview */
+.receipt-preview {
+  width: 180px;
+  max-width: 100%;
+  display: block;
+  margin: 15px auto;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  transition: 0.3s;
+}
+
+.receipt-preview:hover {
+  transform: scale(1.05);
+}
+
+/* Checkbox */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.checkbox input {
+  width: auto;
+  margin: 0;
+}
+
+/* Labels */
+.expense-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .expense-form {
+    padding: 18px;
+  }
+
+  .expense-form input,
+  .expense-form select,
+  .expense-form button {
+    font-size: 15px;
+  }
+}
+/* Highlight when editing */
+.editing-highlight {
+  animation: highlightForm 2s ease;
+}
+
+@keyframes highlightForm {
+  0% {
+    box-shadow: 0 0 0 rgba(0, 123, 255, 0);
+    transform: scale(1);
+  }
+
+  30% {
+    box-shadow: 0 0 25px rgba(0, 123, 255, 0.6);
+    transform: scale(1.02);
+  }
+
+  100% {
+    box-shadow: 0 0 0 rgba(0, 123, 255, 0);
+    transform: scale(1);
+  }
+}
+.cancel-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #b52a37;
+}

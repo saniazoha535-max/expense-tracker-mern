@@ -1,0 +1,103 @@
+.expense-summary {
+  width: 350px;
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 28px 22px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.expense-summary:hover {
+  transform: translateY(-3px);
+}
+
+/* Dark Mode */
+.app.dark .expense-summary {
+  background: #1e1e1e;
+  color: #f1f1f1;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+}
+
+/* Heading */
+.expense-summary h2 {
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: 22px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+/* Summary Rows */
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 4px;
+  border-bottom: 1px solid #eee;
+  font-size: 16px;
+}
+
+.app.dark .summary-item {
+  border-bottom: 1px solid #333;
+}
+
+/* Remove last border */
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+/* Left Text */
+.summary-item span:first-child {
+  font-weight: 500;
+  color: #555;
+}
+
+.app.dark .summary-item span:first-child {
+  color: #ddd;
+}
+
+/* Amount Text */
+.summary-item span:last-child {
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+  .expense-summary {
+    width: 100%;
+    padding: 22px 18px;
+  }
+
+  .expense-summary h2 {
+    font-size: 21px;
+  }
+
+  .summary-item {
+    font-size: 15px;
+  }
+}
+.download-pdf-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+
+  background: var(--accent-color);
+  color: white;
+
+  transition: 0.3s ease;
+}
+
+.download-pdf-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}

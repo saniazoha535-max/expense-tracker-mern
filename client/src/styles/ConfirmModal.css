@@ -1,0 +1,92 @@
+.confirm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeIn .25s ease;
+}
+
+.confirm-modal {
+  width: 400px;
+  max-width: 90%;
+  background: white;
+  border-radius: 18px;
+  padding: 30px;
+  text-align: center;
+  animation: scaleIn .25s ease;
+  box-shadow: 0 20px 60px rgba(0,0,0,.25);
+}
+
+.confirm-icon{
+  font-size:55px;
+  margin-bottom:10px;
+}
+
+.confirm-modal h2{
+  margin-bottom:10px;
+  color:#222;
+}
+
+.confirm-modal p{
+  color:#666;
+  margin-bottom:25px;
+  line-height:1.6;
+}
+
+.confirm-buttons{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+}
+
+.cancel-btn,
+.delete-btn{
+  padding:12px 28px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:600;
+  transition:.25s;
+}
+
+.cancel-btn{
+  background:#ececec;
+}
+
+.cancel-btn:hover{
+  background:#d8d8d8;
+}
+
+.delete-btn{
+  background:#ef4444;
+  color:white;
+}
+
+.delete-btn:hover{
+  background:#dc2626;
+  transform:translateY(-2px);
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+  }
+  to{
+    opacity:1;
+  }
+}
+
+@keyframes scaleIn{
+  from{
+    opacity:0;
+    transform:scale(.9);
+  }
+  to{
+    opacity:1;
+    transform:scale(1);
+  }
+}

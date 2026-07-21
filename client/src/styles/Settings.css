@@ -1,0 +1,67 @@
+.settings-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.app.dark .settings-card {
+  background: #423e3e;
+}
+
+.settings-card button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--accent-color);
+  color: white;
+  transition: 0.3s;
+}
+
+.settings-card button:hover {
+  opacity: 0.9;
+}
+
+.theme-picker {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.theme-picker button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.theme-picker button:hover {
+  transform: scale(1.15);
+}
+.settings-page {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.settings-title {
+  margin-bottom: 30px;
+  color: var(--accent-color);
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+.settings-card {
+  width: 100%;
+  max-width: 520px;
+}
