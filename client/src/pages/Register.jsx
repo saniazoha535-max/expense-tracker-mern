@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useTheme } from "../context/ThemeContext";
 import { toast } from "react-toastify";
-import API from "../api/api";
+import API from "../api/axios";
 
 function Register() {
   const { darkMode } = useTheme();

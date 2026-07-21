@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useTheme } from "../context/ThemeContext";
-import API from "../api/api";
+import API from "../api/axios";
 import { toast } from "react-toastify";
 
 function Login() {
