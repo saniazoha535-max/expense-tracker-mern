@@ -8,11 +8,11 @@ A full-stack Expense Tracker application built using the MERN Stack that helps u
 
 ### Frontend (Vercel)
 
-https://YOUR-VERCEL-LINK.vercel.app
+https://expense-tracker-mern-eight-kohl.vercel.app/
 
 ### Backend API (Render)
 
-https://YOUR-RENDER-LINK.onrender.com
+https://expense-tracker-backend-73wo.onrender.com
 
 ---
 
@@ -175,7 +175,7 @@ Expense-Tracker-MERN
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/expense-tracker-mern.git
+git clone https://github.com/saniazoha535-max/expense-tracker-mern.git
 ```
 
 ### Navigate to the Project Folder
@@ -291,8 +291,8 @@ This project helped me gain practical experience in:
 
 ### Sania Zoha
 
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- LinkedIn: YOUR_LINKEDIN_PROFILE_LINK
+- GitHub: https://github.com/saniazoha535-max
+- LinkedIn: https://www.linkedin.com/in/sania-zoha-a0423b383
 
 ---
 
