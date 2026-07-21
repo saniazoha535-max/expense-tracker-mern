@@ -14,10 +14,10 @@ function Profile() {
     email: "",
   });
 
-  // Expense data
-  const expenses =
-    JSON.parse(localStorage.getItem("expenses")) || [];
+  // Expense state
+  const [expenses, setExpenses] = useState([]);
 
+  // Budget (still stored in localStorage)
   const budget =
     Number(localStorage.getItem("budget")) || 0;
 
@@ -42,14 +42,18 @@ function Profile() {
   const topCategory =
     Object.keys(categoryTotals).length > 0
       ? Object.keys(categoryTotals).reduce((a, b) =>
-          categoryTotals[a] > categoryTotals[b] ? a : b
+          categoryTotals[a] > categoryTotals[b]
+            ? a
+            : b
         )
       : "N/A";
 
   useEffect(() => {
     fetchProfile();
+    fetchExpenses();
   }, []);
 
+  // Fetch profile details
   async function fetchProfile() {
     try {
       const { data } = await API.get("/auth/profile");
@@ -66,6 +70,18 @@ function Profile() {
     }
   }
 
+  // Fetch expenses from MongoDB
+  async function fetchExpenses() {
+    try {
+      const { data } = await API.get("/expenses");
+
+      setExpenses(data);
+    } catch (error) {
+      console.log(error);
+    }
+  }
+
+  // Update profile
   async function handleSubmit(e) {
     e.preventDefault();
 
