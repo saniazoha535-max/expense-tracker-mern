@@ -7,7 +7,7 @@ import Register from "./pages/Register";
 import Reports from "./pages/Reports";
 import Profile from "./pages/Profile";
 import Settings from "./pages/Settings";
-import NotFound from "./pages/NotFound";
+import NotFound from "./pages/Notfound";
 import Analytics from "./pages/Analytics";
 
 function App() {
