@@ -1,4 +1,6 @@
 import "../styles/Analytics.css";
+import { useState, useEffect } from "react";
+import API from "../api/axios";
 
 import ExpenseChart from "../components/ExpenseChart";
 import MonthlyChart from "../components/MonthlyChart";
@@ -10,14 +12,29 @@ import { useTheme } from "../context/ThemeContext";
 function Analytics() {
   const { darkMode, toggleDarkMode } = useTheme();
 
-  const expenses =
-    JSON.parse(localStorage.getItem("expenses")) || [];
+  // State for expenses
+  const [expenses, setExpenses] = useState([]);
 
+  // User and Budget
   const user =
     JSON.parse(localStorage.getItem("user")) || {};
 
   const budget =
     Number(localStorage.getItem("budget")) || 0;
+
+  // Fetch Expenses from Backend
+  useEffect(() => {
+    fetchExpenses();
+  }, []);
+
+  async function fetchExpenses() {
+    try {
+      const { data } = await API.get("/expenses");
+      setExpenses(data);
+    } catch (error) {
+      console.log("Failed to fetch expenses:", error);
+    }
+  }
 
   // Total Amount Spent
   const totalSpent = expenses.reduce(
@@ -34,7 +51,11 @@ function Analytics() {
   // Highest Expense
   const highestExpense =
     expenses.length > 0
-      ? Math.max(...expenses.map((expense) => Number(expense.amount)))
+      ? Math.max(
+          ...expenses.map((expense) =>
+            Number(expense.amount)
+          )
+        )
       : 0;
 
   // Total Transactions
@@ -61,10 +82,14 @@ function Analytics() {
   const topCategory =
     Object.keys(categoryTotals).length > 0
       ? Object.keys(categoryTotals).reduce((a, b) =>
-          categoryTotals[a] > categoryTotals[b] ? a : b
+          categoryTotals[a] >
+          categoryTotals[b]
+            ? a
+            : b
         )
       : "N/A";
 
+  // Logout Function
   function handleLogout() {
     localStorage.removeItem("token");
     localStorage.removeItem("user");
@@ -116,15 +141,15 @@ function Analytics() {
 
         </div>
 
-        {/* Pie Chart */}
+        {/* Expense Distribution */}
 
         <div className="chart-card">
 
           <h2>🥧 Expense Distribution</h2>
 
           <p>
-            This chart shows how your expenses are distributed
-            across different categories.
+            This chart shows how your expenses are
+            distributed across different categories.
           </p>
 
           <div className="chart-wrapper">
@@ -133,7 +158,7 @@ function Analytics() {
 
         </div>
 
-        {/* Monthly Chart */}
+        {/* Monthly Trends */}
 
         <div className="chart-card">
 
