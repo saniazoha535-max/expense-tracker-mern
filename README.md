@@ -1,0 +1,301 @@
+# Expense Tracker - MERN Stack
+
+A full-stack Expense Tracker application built using the MERN Stack that helps users efficiently manage their finances with expense tracking, budget management, bill reminders, analytics, and PDF report generation.
+
+---
+
+## Live Demo
+
+### Frontend (Vercel)
+
+https://YOUR-VERCEL-LINK.vercel.app
+
+### Backend API (Render)
+
+https://YOUR-RENDER-LINK.onrender.com
+
+---
+
+## Features
+
+- JWT-based User Authentication (Login & Register)
+- Add, Edit, Delete and Pin Expenses
+- Budget Tracking System
+- Expense Summary Dashboard
+- Bill Reminders with Due Dates
+- Mark Bills as Paid
+- Interactive Expense Analytics
+- Monthly Spending Trends
+- PDF Expense Report Generation
+- Receipt Image Upload Support
+- Profile Management
+- Dark Mode Support
+- Theme Customization
+- Responsive and Modern UI
+- Secure REST API Integration
+- Fully Deployed Application
+
+---
+
+## Tech Stack
+
+### Frontend
+
+- React.js
+- React Router DOM
+- Axios
+- CSS3
+- Recharts
+- React Toastify
+- jsPDF
+- jsPDF-AutoTable
+
+### Backend
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
+- Bcrypt.js
+- Multer
+- Cloudinary
+
+### Deployment
+
+- Vercel (Frontend)
+- Render (Backend)
+- MongoDB Atlas (Database)
+
+---
+
+## Project Screenshots
+
+### Home Page
+
+![Home](./screenshots/home.png)
+
+---
+
+### Login Page
+
+![Login](./screenshots/login.png)
+
+---
+
+### Register Page
+
+![Register](./screenshots/register.png)
+
+---
+
+### Dashboard
+
+![Dashboard](./screenshots/dashboard.png)
+
+---
+
+### Add Expense
+
+![Add Expense](./screenshots/add-expense.png)
+
+---
+
+### Expense Summary
+
+![Expense Summary](./screenshots/expense-summary.png)
+
+---
+
+### Budget Tracker
+
+![Budget Tracker](./screenshots/budget.png)
+
+---
+
+### Expense Card
+
+![Expense Card](./screenshots/expense-card.png)
+
+---
+
+### Bill Reminders
+
+![Bill Reminder](./screenshots/reminder.png)
+
+---
+
+### Profile Page
+
+![Profile](./screenshots/profile.png)
+
+---
+
+### Settings Page
+
+![Settings](./screenshots/settings.png)
+
+---
+
+### PDF Report Export
+
+![PDF Report](./screenshots/pdf-report.png)
+
+---
+
+## Folder Structure
+
+```
+
+Expense-Tracker-MERN
+│
+├── client
+│   ├── src
+│   ├── public
+│   └── package.json
+│
+├── server
+│   ├── controllers
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   ├── config
+│   └── package.json
+│
+├── screenshots
+│
+└── README.md
+
+```
+
+---
+
+## Installation Guide
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/expense-tracker-mern.git
+```
+
+### Navigate to the Project Folder
+
+```bash
+cd expense-tracker-mern
+```
+
+---
+
+## Frontend Setup
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+---
+
+## Backend Setup
+
+```bash
+cd server
+npm install
+npm run dev
+```
+
+---
+
+## Environment Variables
+
+Create a `.env` file inside the `server` folder and add:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+
+JWT_SECRET=your_secret_key
+
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+
+CLOUDINARY_API_KEY=your_api_key
+
+CLOUDINARY_API_SECRET=your_api_secret
+```
+
+---
+
+## Available Features
+
+| Feature | Status |
+|--------|--------|
+| User Authentication | Completed |
+| Expense CRUD Operations | Completed |
+| Expense Analytics | Completed |
+| Budget Tracking | Completed |
+| Bill Reminders | Completed |
+| PDF Export | Completed |
+| Profile Management | Completed |
+| Dark Mode | Completed |
+| Theme Customization | Completed |
+| Receipt Upload | Completed |
+| Deployment | Completed |
+
+---
+
+## Future Enhancements
+
+- Email Notifications for Bill Reminders
+- Recurring Monthly Expense Tracking
+- Multi-Currency Support
+- AI-Powered Spending Insights
+- Mobile Application Support
+- Expense Sharing and Collaboration
+- Advanced Financial Reports
+
+---
+
+## Deployment
+
+### Frontend
+
+- Deployed using Vercel.
+
+### Backend
+
+- Deployed using Render.
+
+### Database
+
+- Hosted on MongoDB Atlas.
+
+---
+
+## Learning Outcomes
+
+This project helped me gain practical experience in:
+
+- Full Stack MERN Development
+- REST API Development
+- Authentication and Authorization
+- MongoDB Integration
+- State Management in React
+- Deployment using Vercel and Render
+- Responsive UI Design
+- PDF Generation in React Applications
+- Expense Analytics and Data Visualization
+- Git and GitHub Workflow
+
+---
+
+## Author
+
+### Sania Zoha
+
+- GitHub: https://github.com/YOUR_GITHUB_USERNAME
+- LinkedIn: YOUR_LINKEDIN_PROFILE_LINK
+
+---
+
+## License
+
+This project is intended for educational and portfolio purposes.

@@ -47,11 +47,14 @@ function Login() {
       }, 1000);
 
     } catch (error) {
-      toast.error(
-        error.response?.data?.message ||
-          "❌ Login Failed!"
-      );
-    }
+  console.log(error);
+
+  toast.error(
+    error.response?.data?.message ||
+    error.message ||
+    "Registration failed"
+  );
+}
   }
 
   return (
